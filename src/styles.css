@@ -163,7 +163,7 @@ main {
 
 .hero-top {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 240px);
   gap: 1rem;
   align-items: start;
 }
@@ -1205,7 +1205,7 @@ footer p {
   }
 
   .hero-portrait-card {
-    width: min(320px, 100%);
+    width: min(240px, 100%);
     justify-self: start;
   }
 
@@ -1274,7 +1274,7 @@ footer p {
   }
 
   .hero-portrait-card {
-    width: min(300px, 100%);
+    width: min(220px, 100%);
     margin-top: 0.2rem;
   }
 
