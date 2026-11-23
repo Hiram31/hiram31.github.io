@@ -122,7 +122,10 @@ export type AwardItem = {
 
 export const profile = {
   name: "Jiwei Zhou, Ph.D.",
-  headline: "Computer Vision Scientist and Applied AI Researcher",
+  headline: {
+    start: "Computer Vision Scientist &",
+    end: "Applied AI Researcher"
+  },
   subheadline: "",
   focusAreas: [
     "Applied AI",
@@ -213,8 +216,8 @@ export const profile = {
         "Conduct interdisciplinary research in applied AI to drive innovation in engineering design, smart manufacturing, and technology education.",
         "Lead deployment of AI-powered vision systems in IoT-enabled smart appliances for real-time crop monitoring and autonomous decision-making.",
         "Collaborate across hardware and software teams to design cyber-physical prototypes integrating imaging sensors, edge AI, and cloud analytics.",
-        "Develop and optimize machine learning and deep learning algorithms for computer vision hardware and software.",
-        "Develop research proposals to secure external funding for research and development."
+        "Design and optimize machine learning and deep learning algorithms for computer vision hardware and software.",
+        "Develop proposals to secure external funding for research and development."
       ],
       stack: ["Computer Vision", "Deep Learning", "IoT", "Edge-to-Cloud AI", "Precision Agriculture"]
     },
@@ -530,8 +533,14 @@ export const profile = {
   manuscriptsInPreparation: [
     {
       title:
+        "Convenience, Confidence, and Conscience: A Mixed-Methods Study of Generative AI Use and Perception",
+      venue: "Planned Submission (2026)",
+      status: "In Preparation"
+    },
+    {
+      title:
         "GenAI-Aided Design in Engineering Education: Competencies, Challenges, and Opportunities",
-      venue: "Planned Submission",
+      venue: "Planned Submission (2026)",
       status: "In Preparation"
     }
   ] as ManuscriptItem[],
@@ -831,6 +840,7 @@ export const profile = {
         "Image and Vision Computing",
         "International Journal of Information Management Data Insights",
         "Journal of Industrial Information Integration",
+        "Neural Networks",
         "Results in Engineering",
         "SoftwareX",
         "Transactions on Graphics"

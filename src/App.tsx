@@ -98,6 +98,10 @@ const navItems = [
 ];
 
 const featuredRepoNames = ["CADialogue", "Drawing-Checker", "MAS-DFM"];
+const activeManuscriptCount =
+  profile.manuscriptsUnderReview.length +
+  profile.manuscriptsSubmitted.length +
+  profile.manuscriptsInPreparation.length;
 const mapMyVisitorsScriptSrc =
   "https://mapmyvisitors.com/map.js?cl=ffffff&w=a&t=tt&d=vpkCxKQ2ByhD-7oXnjNhlxPOH0Rxuf_I3M93SurEQbA";
 const mapMyVisitorsHref = "https://mapmyvisitors.com/web/1c2uq";
@@ -497,10 +501,7 @@ function App() {
         if (stat.label === "Active Manuscripts") {
           return {
             ...stat,
-            value: String(
-              profile.manuscriptsUnderReview.length +
-                profile.manuscriptsInPreparation.length
-            )
+            value: String(activeManuscriptCount)
           };
         }
 
@@ -764,7 +765,10 @@ function App() {
         <section className="hero reveal" id="about">
           <div className="hero-top">
             <div className="hero-copy">
-              <h1>{profile.headline}</h1>
+              <h1>
+                {profile.headline.start}{" "}
+                <span className="hero-headline-end">{profile.headline.end}</span>
+              </h1>
               {profile.subheadline ? (
                 <p className="subheadline">{profile.subheadline}</p>
               ) : null}
@@ -1071,7 +1075,7 @@ function App() {
           )}
           </CollapsibleList>
 
-          <CollapsibleList title="Active Manuscripts" count={profile.manuscriptsUnderReview.length + profile.manuscriptsSubmitted.length + profile.manuscriptsInPreparation.length}
+          <CollapsibleList title="Active Manuscripts" count={activeManuscriptCount}
             hasMore={[profile.manuscriptsUnderReview, profile.manuscriptsSubmitted, profile.manuscriptsInPreparation].some((items) => items.length > 1)}>
           {(expanded) => (
           <div className="split-grid">
