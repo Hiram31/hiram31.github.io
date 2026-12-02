@@ -812,7 +812,7 @@ export const profile = {
       category: "Conference Reviewer",
       entries: [
         "ASEE Annual Conference & Exposition, 2023, 2024, 2026",
-        "ASME International Manufacturing Science and Engineering Conference (MSEC), 2026",
+        "ASME International Manufacturing Science and Engineering Conference (MSEC), 2026, 2027",
         "ASME International Mechanical Engineering Congress and Exposition (IMECE), 2026",
         "IEEE Frontiers in Education Conference (FIE), 2025, 2026",
         "IEEE Visualization and Visual Analytics (VIS), 2026",

@@ -791,8 +791,8 @@ function App() {
                     <a
                       key={link.label}
                       href={resolvedHref}
-                      target={link.href.startsWith("http") ? "_blank" : undefined}
-                      rel={link.href.startsWith("http") ? "noreferrer" : undefined}
+                      target="_blank"
+                      rel="noreferrer"
                     >
                       {iconSrc ? (
                         <span className="hero-link-icon" aria-hidden="true">
