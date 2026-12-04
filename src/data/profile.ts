@@ -420,6 +420,11 @@ export const profile = {
   journalArticles: [
     {
       citation:
+        "Company, P., Camba, J. D., Zhou, J., and Contero, M. (2027). Bridging Conceptual and Embodiment Design Using Sketch-Based Modeling and Feature Recognition. Computer-Aided Design and Applications, 24(3), 308-323.",
+      href: "https://doi.org/10.14733/cadaps.2027.308-323"
+    },
+    {
+      citation:
         "Gupta, D., Camba, J. D., Fuerst, T., and Zhou, J. (2026). From Queries to Conversations: Exploring AI-Based Virtual Assistant Adoption, Usability, and Impact in Engineering Education. ASEE Computers in Education, 15(4).",
       href: "https://doi.org/10.18260/B4D7-9A-19836"
     },
